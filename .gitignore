@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-server/
+.local/
+data/avatars/
+data/giveaways/
+*.log
+.DS_Store

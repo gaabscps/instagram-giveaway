@@ -1,0 +1,17 @@
+{"ts":"2026-04-17T04:49:01.540Z","event":"trace-started"}
+{"ts":"2026-04-17T04:49:01.541Z","event":"job-started","postUrl":"https://www.instagram.com/reel/DRx1vysj2EN/","shortcode":"DRx1vysj2EN","headless":false,"slowMoMs":"75","keepOpenMs":"60000"}
+{"ts":"2026-04-17T04:49:02.076Z","event":"main-frame-navigated","url":"https://www.instagram.com/reel/DRx1vysj2EN/"}
+{"ts":"2026-04-17T04:49:02.731Z","event":"main-frame-navigated","url":"https://www.instagram.com/reel/DRx1vysj2EN/"}
+{"ts":"2026-04-17T04:49:02.786Z","event":"browser-console","type":"info","text":"Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner."}
+{"ts":"2026-04-17T04:49:02.790Z","event":"browser-console","type":"log","text":"\n%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black;"}
+{"ts":"2026-04-17T04:49:02.791Z","event":"browser-console","type":"log","text":"\n%cThis is a browser feature intended for developers. If someone told you to copy-paste something here to enable an Instagram feature or \"hack\" someone's account, it is a scam and will give them access to your Instagram account. font-family:helvetica; font-size:20px; "}
+{"ts":"2026-04-17T04:49:02.791Z","event":"browser-console","type":"log","text":"\n%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px; "}
+{"ts":"2026-04-17T04:49:02.791Z","event":"browser-console","type":"log","text":"\n%c "}
+{"ts":"2026-04-17T04:49:02.957Z","event":"screenshot-saved","label":"after-goto","path":"/Users/gabrielandrade/Developer/instagram-giveaway/logs/extractions/1f16eadd-9719-4cb6-94e0-d39388b249dd/after-goto.png"}
+{"ts":"2026-04-17T04:49:03.014Z","event":"html-saved","label":"after-goto","path":"/Users/gabrielandrade/Developer/instagram-giveaway/logs/extractions/1f16eadd-9719-4cb6-94e0-d39388b249dd/after-goto.html"}
+{"ts":"2026-04-17T04:49:03.015Z","event":"login-required","url":"https://www.instagram.com/reel/DRx1vysj2EN/"}
+{"ts":"2026-04-17T04:49:03.227Z","event":"screenshot-saved","label":"login-required","path":"/Users/gabrielandrade/Developer/instagram-giveaway/logs/extractions/1f16eadd-9719-4cb6-94e0-d39388b249dd/login-required.png"}
+{"ts":"2026-04-17T04:49:03.266Z","event":"html-saved","label":"login-required","path":"/Users/gabrielandrade/Developer/instagram-giveaway/logs/extractions/1f16eadd-9719-4cb6-94e0-d39388b249dd/login-required.html"}
+{"ts":"2026-04-17T04:49:03.496Z","event":"trace-saved","path":"/Users/gabrielandrade/Developer/instagram-giveaway/logs/extractions/1f16eadd-9719-4cb6-94e0-d39388b249dd/trace.zip"}
+{"ts":"2026-04-17T04:49:32.850Z","event":"login-timeout-or-failed"}
+{"ts":"2026-04-17T04:49:32.852Z","event":"trace-stop-failed","error":"Error: tracing.stop: Target page, context or browser has been closed"}

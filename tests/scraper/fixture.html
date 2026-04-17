@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Instagram Post Fixture</title></head>
+<body>
+<article>
+  <ul id="comments">
+    <li>
+      <img src="https://cdninstagram.com/fake/user1.jpg" alt="user1 avatar">
+      <a href="/user1/">user1</a>
+      <span>Great post!</span>
+    </li>
+    <li>
+      <img src="https://cdninstagram.com/fake/user2.jpg" alt="user2 avatar">
+      <a href="/user2/">user2</a>
+      <span>Amazing!</span>
+    </li>
+    <li>
+      <a href="/user3/">user3</a>
+      <span>Love it!</span>
+    </li>
+    <li>
+      <a href="/user1/">user1</a>
+      <span>Me again!</span>
+    </li>
+    <li>
+      <a href="/user4/">user4</a>
+      <span>Wow!</span>
+    </li>
+  </ul>
+
+  <div id="extra-comments" style="display:none">
+    <li>
+      <a href="/user5/">user5</a>
+      <span>Extra!</span>
+    </li>
+    <li>
+      <a href="/user6/">user6</a>
+      <span>Also extra!</span>
+    </li>
+  </div>
+
+  <button onclick="document.getElementById('extra-comments').style.display='block'; this.remove()">
+    Load more comments
+  </button>
+</article>
+</body>
+</html>
